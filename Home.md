@@ -1,4 +1,5 @@
 Welcome to the JMeter wiki!
 
-* [Dependencies](https://github.com/maciejzaleski/JMeter/wiki/Dependencies)
-* [Installation](https://github.com/maciejzaleski/JMeter/wiki/Installation)
+* [Dependencies](http://github.com/maciejzaleski/JMeter/wiki/Dependencies)
+* [Installation](http://github.com/maciejzaleski/JMeter/wiki/Installation)
+* [Features](http://github.com/maciejzaleski/JMeter/wiki/Features)
