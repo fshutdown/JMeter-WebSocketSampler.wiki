@@ -10,7 +10,7 @@ If no response is received within the time specified as a response timeout the s
 
 Since the server can send a message to the client at any time it would be possible to receive a server response while no sampler is waiting for a message. In order to avoid those cases it is possible to specify message backlog which will keep the last N messages received by the WebSocket.
 
-**Streaming and Short lived connection **
+# Streaming and Short lived connection
 Depending on the tested application the test might need to simulate HTTP like request-response connection model or multiple clients maintaining a connection over the whole duration of a test. Both of those tests could be accomplished with the WebSocker sampler.
 
 Streaming connection will remain open for as long as the test is running or until the one of the responses will match the “close connection pattern”. Even when the connection is closed it will be automatically reopened the next time it is required.
