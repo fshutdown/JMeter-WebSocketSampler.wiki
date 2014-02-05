@@ -1,4 +1,4 @@
-**Web Server connection and timeouts**
+# Web Server connection and timeouts
 Similarly to the HTTP Sampler Server WebSocket connection needs a server address and a port number to initiate a connection. Firstly JMeter sends HTTP request to the server requesting connection upgrade to the WebSocket protocol. When the connection is successfully established server will send a confirmation message finishing the handshake. If for any reason the confirmation is not sent from the server within the connection timeout period the sampler will fail.
 
 Due to the fact that current implementation is using Eclipse Jetty libraries for WebSocket connection is not possible to use web server via a proxy server. 
