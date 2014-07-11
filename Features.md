@@ -4,7 +4,7 @@ WebSocket Sampler supports ws and wss protocols which represents http and https 
 # Streaming connection
 WebSocket protocol allows for COMET-like connections which could remain open for a long period of time. By enabling streaming connection JMeter will maintain the WebSocket session after receiving the response. The same connection could be referenced by different samplers by means of Connection Id field.
 
-Connections are not shared between threads so that if two virtual users execute the same script both will create there own WebSocket connection.
+Connections are not shared between threads so that if two virtual users execute the same script both will create their own WebSocket connection.
 
 Streaming connection will be closed when a response matching connection termination pattern is received or when the test is stopped.
 
